@@ -1,0 +1,156 @@
+/* general styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+}
+
+   
+
+/* NAVBER */
+
+.navber {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #222;
+    color:rgb(33, 95, 97);
+    position: sticky;
+    top: 0;
+}
+
+.navber .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+} 
+.nav-links a {
+  text-decoration:none;
+  color: #fff;
+  transition: 0.3s;
+ }
+
+.nav-links a:hover {
+    color: #00adb5;
+}
+
+/* HERO SECTOION */
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("bg.jpg.jpg") no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+.hero span {
+    color:rgb(33, 95, 97);
+}
+
+.hero-section span {
+    display: inline-block;
+    border-right: 2px solid #333;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 4s steps(20,end), blink 0.75s step-end infinite;
+
+}
+
+@keyframes  typing {
+    from { width: 0}
+    to {width: 100%;}    
+}
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background:rgb(126, 122, 122);
+    color: #0d585c;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+
+}
+
+.btn :hover {
+    background:black;
+}
+
+/* Projects Section */
+
+.projects{
+    padding:60px 20px ;
+    text-align: center;
+    /*background: linear-gradient(rgba(103, 152, 162, 0.5), rgba(0,0,0,0.5)), url("your-image.jpg") no-repeat center center/cover;
+    color: #fff;   */      
+    padding: 60px 20px; 
+}
+
+.project-grid {
+    display : grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 3fr));;
+    gap:20px;
+}
+
+.project-card {
+    background: #eee;
+    padding: 40px;
+    border-radius: 20px;
+    transition: 0.3s;
+    color: #222;
+}
+
+.project-card:hover {
+    background: #00adb5;
+    color: #fff;
+    transform: scale(1.05);
+} 
+
+/* Contact Section */
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: #72a1a3;
+}
+
+.contact a {
+    color: #00adb5;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration:underline;
+}
+
+/* Footer */
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
